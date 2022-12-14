@@ -5,7 +5,7 @@ Hier entsteht eine interaktive Webseite zum Betrachten der Baumdaten der Stadt B
 ## Quick Setup
 Die readme.md führt die notwendigen Schritte auf und ist in folgendem Link enthalten: [readme.md](https://github.com/codeforbielefeld/baumkataster#readme)
 
-## App starten nachdem Setup
+## App starten nach dem Quick Setup
 
 Im Quick Setup wurde eine virtuelle Umgebung erstellt. Zum Starten dieser Umgebung nutzen Sie diesen Befehl aus dem geklonten Repository.
 `source ./venv/bin/activate`
