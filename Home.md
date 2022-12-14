@@ -3,7 +3,7 @@
 Hier entsteht eine interaktive Webseite zum Betrachten der Baumdaten der Stadt Bielefeld.
 
 ## Quick Setup
-
+Die readme.md führt die notwendigen Schritte auf und ist in folgendem Link enthalten: [readme.md](https://github.com/codeforbielefeld/baumkataster#readme)
 
 ## App starten nachdem Setup
 
